@@ -10,7 +10,7 @@ readme = "README.md"
 authors = [
     { name = "Om Ghante", email = "omghante@gmail.com" }
 ]
-license = { text = "MIT" }
+license = "MIT"
 requires-python = ">=3.10"
 keywords = ["reliability", "self-healing", "root-cause-analysis", "gnn", "auto-patch", "sre", "aiops"]
 classifiers = [

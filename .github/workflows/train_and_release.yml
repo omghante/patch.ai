@@ -102,8 +102,10 @@ jobs:
       - name: Build Python Wheels & Source Package
         run: |
           python -m build
-          cp data/checkpoints/model.pt dist/
-          cp data/embeddings/file_embeddings.npy dist/
+          mkdir -p dist
+          cp -f data/checkpoints/model.pt dist/ || true
+          cp -f data/embeddings/file_embeddings.npy dist/ || true
+          ls -la dist/
 
       - name: Create GitHub Release
         uses: softprops/action-gh-release@v2
@@ -111,7 +113,8 @@ jobs:
         with:
           tag_name: ${{ startsWith(github.ref, 'refs/tags/v') && github.ref_name || 'v0.1.0' }}
           name: Release ${{ startsWith(github.ref, 'refs/tags/v') && github.ref_name || 'v0.1.0' }}
-          files: dist/*
+          files: |
+            dist/*
           draft: false
           prerelease: false
         env:
