@@ -1,0 +1,27 @@
+# Patch.ai v1 — Dependencies
+# Autonomous Reliability & Self-Healing AI Engine
+
+# Core ML
+torch>=2.0.0,<3.0.0
+numpy>=1.24.0
+
+# Graph Neural Network & Topology
+networkx>=3.1,<4.0.0
+
+# Log Stream & Telemetry File Watching
+watchdog>=3.0.0,<5.0.0
+
+# CLI & Interface
+click>=8.1.0,<9.0.0
+rich>=13.0.0,<14.0.0
+
+# Serialization & Speed
+orjson>=3.9.0,<4.0.0
+
+# Testing & Coverage
+pytest>=7.4.0,<9.0.0
+pytest-cov>=4.1.0,<6.0.0
+
+# Utilities
+pathspec>=0.11.0,<1.0.0
+huggingface_hub>=0.20.0

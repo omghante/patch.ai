@@ -1,0 +1,56 @@
+# ============================================================
+# Patch.ai — .gitignore
+# ============================================================
+
+# -------------------- Python --------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+*.whl
+
+# -------------------- Virtual Environments --------------------
+venv/
+.venv/
+env/
+.env/
+ENV/
+
+# -------------------- Testing --------------------
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+
+# -------------------- IDE / Editors --------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.settings/
+
+# -------------------- OS --------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# -------------------- Model Artifacts --------------------
+# Trained checkpoints & embeddings (auto-created at runtime)
+data/
+
+# -------------------- Jupyter --------------------
+.ipynb_checkpoints/
+
+# -------------------- Misc --------------------
+*.log
+*.tmp
+*.bak
+.gitcontext/
