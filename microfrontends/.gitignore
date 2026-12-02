@@ -1,0 +1,7 @@
+node_modules/
+dist/
+dist-mfe/
+.vite/
+*.local
+!src/data/
+!src/data/*
